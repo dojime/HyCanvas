@@ -54,7 +54,7 @@
     "concurrently": "^9.1.0",
     "dotenv-cli": "^8.0.0",
     "puppeteer-core": "^25.5.0",
-    "shx": "^0.3.4"
+    "shx": "^0.4.0"
   },
   "overrides": {
     "dompurify": "^3.4.16",
